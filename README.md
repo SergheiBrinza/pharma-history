@@ -1,5 +1,7 @@
 # pharma-history
 
+*Source code is kept private and is available on request.*
+
 ## Old pharmacopoeias, read as data
 
 When a remedy was dropped from the British Pharmacopoeia, did it disappear everywhere? This project lines up editions, lists the remedies that were removed, maps them to modern plant species and checks whether those species are still official medicines in other living traditions.
